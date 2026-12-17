@@ -1,0 +1,7 @@
+# Python 3.10 - 3.13 ile test edildi. Rapordaki sayılar bu sürümlerle üretildi.
+pymodbus==3.16.3
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+xgboost==3.2.0
+matplotlib>=3.8

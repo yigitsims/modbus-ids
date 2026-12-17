@@ -1,0 +1,290 @@
+[
+ {
+  "src": "ATK-00",
+  "attack": "DoS",
+  "t0": 73.30235818112364,
+  "t1": 151.26279715495303,
+  "period": "train"
+ },
+ {
+  "src": "ATK-01",
+  "attack": "DoS",
+  "t0": 229.79874759062793,
+  "t1": 287.8925649009487,
+  "period": "train"
+ },
+ {
+  "src": "ATK-02",
+  "attack": "KomutEnjeksiyonu",
+  "t0": 384.78458920345344,
+  "t1": 486.6126562497367,
+  "period": "train"
+ },
+ {
+  "src": "ATK-03",
+  "attack": "KomutEnjeksiyonu",
+  "t0": 547.647068775242,
+  "t1": 647.4023080614342,
+  "period": "train"
+ },
+ {
+  "src": "ATK-04",
+  "attack": "DoS",
+  "t0": 695.8961120560748,
+  "t1": 765.3908787008601,
+  "period": "train"
+ },
+ {
+  "src": "ATK-05",
+  "attack": "VeriManipulasyonu",
+  "t0": 914.7285737130991,
+  "t1": 993.4370588073166,
+  "period": "train"
+ },
+ {
+  "src": "ATK-06",
+  "attack": "VeriManipulasyonu",
+  "t0": 1101.1069568045448,
+  "t1": 1167.7155106100524,
+  "period": "train"
+ },
+ {
+  "src": "ATK-07",
+  "attack": "Tekrar",
+  "t0": 1200.4747031075933,
+  "t1": 1309.1649519568625,
+  "period": "train",
+  "needs_capture": true
+ },
+ {
+  "src": "ATK-08",
+  "attack": "KomutEnjeksiyonu",
+  "t0": 1411.9880075768124,
+  "t1": 1497.137601403582,
+  "period": "train"
+ },
+ {
+  "src": "ATK-09",
+  "attack": "DoS",
+  "t0": 1543.711731505968,
+  "t1": 1651.4534794453436,
+  "period": "train"
+ },
+ {
+  "src": "ATK-10",
+  "attack": "VeriManipulasyonu",
+  "t0": 1762.2868847451289,
+  "t1": 1833.45035159956,
+  "period": "train"
+ },
+ {
+  "src": "ATK-11",
+  "attack": "DoS",
+  "t0": 1866.0431127436195,
+  "t1": 1929.691470318094,
+  "period": "train"
+ },
+ {
+  "src": "ATK-12",
+  "attack": "Tekrar",
+  "t0": 2043.8865017957198,
+  "t1": 2098.335843634652,
+  "period": "train",
+  "needs_capture": true
+ },
+ {
+  "src": "ATK-13",
+  "attack": "VeriManipulasyonu",
+  "t0": 2253.924250150028,
+  "t1": 2323.1411700825174,
+  "period": "train"
+ },
+ {
+  "src": "ATK-14",
+  "attack": "Tekrar",
+  "t0": 2409.727116531891,
+  "t1": 2462.357573532855,
+  "period": "train",
+  "needs_capture": true
+ },
+ {
+  "src": "ATK-15",
+  "attack": "Kesif",
+  "t0": 2597.7426325479305,
+  "t1": 2677.41821012749,
+  "period": "train"
+ },
+ {
+  "src": "ATK-16",
+  "attack": "Kesif",
+  "t0": 2695.2186010600967,
+  "t1": 2774.0940517419517,
+  "period": "train"
+ },
+ {
+  "src": "ATK-17",
+  "attack": "Kesif",
+  "t0": 2888.0136637474393,
+  "t1": 2991.594779598803,
+  "period": "train"
+ },
+ {
+  "src": "ATK-18",
+  "attack": "KomutEnjeksiyonu",
+  "t0": 3118.2327193597234,
+  "t1": 3170.9932089020203,
+  "period": "train"
+ },
+ {
+  "src": "ATK-19",
+  "attack": "DoS",
+  "t0": 3195.7716737417704,
+  "t1": 3301.925797957668,
+  "period": "train"
+ },
+ {
+  "src": "ATK-20",
+  "attack": "Kesif",
+  "t0": 3372.717034674037,
+  "t1": 3476.3522247507385,
+  "period": "train"
+ },
+ {
+  "src": "ATK-21",
+  "attack": "Tekrar",
+  "t0": 3622.4776686601585,
+  "t1": 3681.7079903754457,
+  "period": "train",
+  "needs_capture": true
+ },
+ {
+  "src": "ATK-22",
+  "attack": "Tekrar",
+  "t0": 3722.0726813123792,
+  "t1": 3812.211336280348,
+  "period": "train",
+  "needs_capture": true
+ },
+ {
+  "src": "ATK-23",
+  "attack": "VeriManipulasyonu",
+  "t0": 3864.350267662193,
+  "t1": 3954.5975166176677,
+  "period": "train"
+ },
+ {
+  "src": "ATK-24",
+  "attack": "KomutEnjeksiyonu",
+  "t0": 4050.5326881392107,
+  "t1": 4159.272181036117,
+  "period": "train"
+ },
+ {
+  "src": "ATK-25",
+  "attack": "Tekrar",
+  "t0": 4278.792160749142,
+  "t1": 4334.434225762968,
+  "period": "train",
+  "needs_capture": true
+ },
+ {
+  "src": "ATK-26",
+  "attack": "VeriManipulasyonu",
+  "t0": 4459.685885741506,
+  "t1": 4520.085274868822,
+  "period": "train"
+ },
+ {
+  "src": "ATK-27",
+  "attack": "Kesif",
+  "t0": 4576.7568184341935,
+  "t1": 4639.8640052210585,
+  "period": "train"
+ },
+ {
+  "src": "ATK-28",
+  "attack": "Kesif",
+  "t0": 4787.152592125193,
+  "t1": 4841.124287976102,
+  "period": "train"
+ },
+ {
+  "src": "ATK-29",
+  "attack": "KomutEnjeksiyonu",
+  "t0": 4914.727207320663,
+  "t1": 4987.351252355705,
+  "period": "train"
+ },
+ {
+  "src": "ATK-30",
+  "attack": "Tekrar",
+  "t0": 5090.014471177773,
+  "t1": 5165.585230961575,
+  "period": "test",
+  "needs_capture": true
+ },
+ {
+  "src": "ATK-31",
+  "attack": "Tekrar",
+  "t0": 5397.144389705774,
+  "t1": 5451.894259343269,
+  "period": "test",
+  "needs_capture": true
+ },
+ {
+  "src": "ATK-32",
+  "attack": "VeriManipulasyonu",
+  "t0": 5483.765637627501,
+  "t1": 5553.19170591515,
+  "period": "test"
+ },
+ {
+  "src": "ATK-33",
+  "attack": "KomutEnjeksiyonu",
+  "t0": 5766.133825971211,
+  "t1": 5820.401776423844,
+  "period": "test"
+ },
+ {
+  "src": "ATK-34",
+  "attack": "DoS",
+  "t0": 5947.878200278273,
+  "t1": 6014.287990312415,
+  "period": "test"
+ },
+ {
+  "src": "ATK-35",
+  "attack": "Kesif",
+  "t0": 6234.852913085515,
+  "t1": 6296.898694912294,
+  "period": "test"
+ },
+ {
+  "src": "ATK-36",
+  "attack": "Kesif",
+  "t0": 6348.9743044911775,
+  "t1": 6453.469643469915,
+  "period": "test"
+ },
+ {
+  "src": "ATK-37",
+  "attack": "KomutEnjeksiyonu",
+  "t0": 6626.251643892613,
+  "t1": 6705.776352128652,
+  "period": "test"
+ },
+ {
+  "src": "ATK-38",
+  "attack": "VeriManipulasyonu",
+  "t0": 6811.062024449755,
+  "t1": 6911.08627356462,
+  "period": "test"
+ },
+ {
+  "src": "ATK-39",
+  "attack": "DoS",
+  "t0": 7008.9102353978915,
+  "t1": 7067.453786411184,
+  "period": "test"
+ }
+]

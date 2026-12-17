@@ -1,0 +1,7 @@
+,Normal,DoS,Kesif,KomutEnjeksiyonu,Tekrar,VeriManipulasyonu
+Normal,3219,0,0,0,0,0
+DoS,0,65,0,0,0,0
+Kesif,0,0,85,0,0,0
+KomutEnjeksiyonu,0,0,0,61,0,7
+Tekrar,0,0,0,0,66,0
+VeriManipulasyonu,0,0,0,5,0,82
